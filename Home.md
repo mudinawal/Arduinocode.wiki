@@ -1,5 +1,4 @@
 # ## Welcome to the Arduino wiki!
-![alt](https://share.google/images/XPWyUj99ktWdErEnJ)
 [Arduino](https://share.google/images/XPWyUj99ktWdErEnJ)
 
 ## What is Arduino
